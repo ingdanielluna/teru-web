@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teru · Gestión para distribuidoras de insumos agrícolas</title>
+<meta name="description" content="Teru reúne la facturación electrónica, los clientes, el stock y las cobranzas de una distribuidora de insumos agrícolas. Hecho en Paraguay.">
+<meta name="theme-color" content="#20262C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Teru · Tu distribuidora, en orden">
+<meta property="og:description" content="Gestión para distribuidoras de insumos agrícolas. Hecho en Paraguay.">
+<meta property="og:url" content="https://teru.com.py/">
+<meta property="og:locale" content="es_PY">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--ink:#20262C;--text:#4A535C;--line:#C9CFD5;--green:#3F6B26;--green-dark:#2E501B;--field:#5B8C3A;--mist:#F4F6F2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0}
+h1,h2{font-family:Montserrat,system-ui,sans-serif;letter-spacing:-.01em}
+p{margin:0}
+a{color:var(--green)}a:hover{color:var(--green-dark)}
+:focus-visible{outline:3px solid var(--field);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px;z-index:10}
+.skip:focus{left:8px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:24px;padding-bottom:24px}
+.logo{height:44px;width:auto;display:block}
+nav{display:flex;gap:28px;flex-wrap:wrap;font-size:15px;font-weight:500}
+nav a{color:var(--ink);text-decoration:none;padding:10px 0}
+nav a:hover{color:var(--green)}
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:56px;padding-bottom:24px}
+.hero-text{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+.hero h1{font-weight:700;font-size:clamp(40px,6vw,72px);line-height:1.02;letter-spacing:-.02em}
+.lead{font-size:19px;line-height:1.6;color:var(--text);max-width:520px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:16px;padding:15px 26px;border-radius:10px;border:1px solid transparent}
+.btn-primary{background:var(--green);color:#fff}.btn-primary:hover{background:var(--green-dark);color:#fff}
+.btn-ghost{color:var(--ink);border-color:var(--line)}.btn-ghost:hover{border-color:var(--ink);color:var(--ink)}
+.btn-light{background:#fff;color:var(--ink)}.btn-light:hover{background:#E6EFDF;color:var(--ink)}
+.hero-mark{flex:1 1 300px;display:flex;justify-content:center}
+.hero-mark svg{width:100%;max-width:380px;height:auto}
+.horizon{display:block;width:100%;height:72px}
+section{scroll-margin-top:16px}
+.block{padding-top:72px;padding-bottom:72px}
+.block h2{font-weight:600;font-size:34px;line-height:1.15}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px;margin-top:40px}
+.feature{display:flex;flex-direction:column;gap:12px;padding-top:20px;border-top:2px solid var(--ink)}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:5px 10px;border-radius:999px;color:var(--text);background:#EEF0F2}
+.tag-first{color:var(--green-dark);background:#E6EFDF}
+.feature h3{font-size:21px;font-weight:600}
+.feature p,.points li{font-size:16px;line-height:1.6;color:var(--text)}
+.mist{background:var(--mist)}
+.field{display:flex;flex-wrap:wrap;gap:48px}
+.field h2{flex:1 1 320px}
+.points{flex:2 1 480px;margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px 40px}
+.points strong{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
+.dark{background:var(--ink);color:#fff}
+.contact{display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.contact div{flex:1 1 480px;display:flex;flex-direction:column;gap:12px}
+.contact p{font-size:18px;line-height:1.6;color:#C9CFD5}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:20px;padding-bottom:32px;font-size:13px;color:#A9B1B9;border-top:1px solid rgba(255,255,255,.12)}
+@media (max-width:600px){.wrap{padding:0 20px}nav{gap:18px}.hero{padding-top:24px}.block{padding-top:56px;padding-bottom:56px}.block h2{font-size:28px}.hero-mark svg{max-width:220px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header>
+  <div class="wrap">
+    <a href="/" aria-label="Teru, inicio"><svg class="logo" role="img" aria-label="Teru" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 948 450"><g transform="translate(10 2)"><g stroke="#5B8C3A" stroke-width="11" stroke-linecap="butt" fill="none"><path d="M118 378 L336 343"/><path d="M88 404 L306 369"/><path d="M58 430 L276 395"/></g><g stroke="#20262C" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M214 272 L207 318 L212 358"/><path d="M239 270 L232 314 L237 354"/></g><path fill="#20262C" d="M58 256 C104 232 150 196 194 170 C210 160 222 148 226.9 129.7 A42 42 0 1 1 292.1 141.2 C300 164 303 192 293 220 C283 250 252 277 210 279 C156 281 108 272 58 256 Z"/><path fill="#20262C" d="M249 73 C224 66 194 54 156 30 C188 58 216 76 241 87 Z"/><path fill="#20262C" d="M296 96 L343 118 L294 128 Z"/><path fill="#FFFFFF" d="M284 222 C275 246 250 268 210 269.5 C170 271 132 264 102 256 C162 252 228 240 267 200 C275 205 281 212 284 222 Z"/><circle cx="274" cy="104" r="12.5" fill="#D7332C"/><circle cx="275.5" cy="105.5" r="5.2" fill="#20262C"/><path fill="#20262C" d="M257 85 L293 90 L293 101 L257 94 Z"/></g><path fill="#20262C" transform="translate(420 300) scale(0.21428571428571427)" d="M235.99143724257533 0.0V-590.1380880121396H4.0V-700H597.7585085627575V-590.1380880121396H365.7670713201821V0.0ZM934.844786473011 6.517233904183828Q846.1637762844136 6.517233904183828 779.5 -28.741383047908087Q712.8362237155864 -64.0 676.1896813353566 -125.88792542813788Q639.5431389551268 -187.77585085627575 639.5431389551268 -267.03446780836765Q639.5431389551268 -346.5517017125515 675.2543355733795 -408.3749729026664Q710.9655321916323 -470.1982440927813 773.6293084760459 -505.3275525688273Q836.2930847604596 -540.4568610448732 915.5861695209192 -540.4568610448732Q993.974094949057 -540.4568610448732 1055.0732169954476 -506.28013223498806Q1116.1723390418383 -472.10340342510295 1151.142152612183 -409.97409494905696Q1186.1119661825278 -347.844786473011 1186.1119661825278 -263.5517017125515Q1186.1119661825278 -255.9051593323217 1185.5473119445046 -245.75861695209193Q1184.9826577064816 -235.61207457186214 1183.9826577064816 -227.0948406676783H739.4739865597226V-309.974094949057H1117.9655321916323L1068.663884673748 -283.58616952091916Q1069.534576197702 -329.51723390418385 1049.7630067201387 -364.64226100151745Q1029.9914372425753 -399.76728809885105 995.6250270973336 -419.66816605246044Q961.2586169520919 -439.5690440060698 915.844786473011 -439.5690440060698Q870.4309559939302 -439.5690440060698 835.5645458486885 -419.66816605246044Q800.6981357034467 -399.76728809885105 781.4265662258833 -364.2069152395404Q762.15499674832 -328.6465423802298 762.15499674832 -280.974094949057V-260.9051593323217Q762.15499674832 -212.84478647301106 783.9912204639063 -176.0904508996315Q805.8274441794927 -139.3361153262519 845.7585085627574 -118.99989161066551Q885.689572946022 -98.66366789507913 938.3620203771949 -98.66366789507913Q983.3275525688273 -98.66366789507913 1019.1465423802298 -113.01712551484934Q1054.9655321916323 -127.37058313461955 1082.8362237155864 -156.94818989811404L1150.3361153262517 -79.74138304790809Q1113.818881422068 -37.61207457186213 1059.2369932798613 -15.54742033383915Q1004.6551051376545 6.517233904183828 934.844786473011 6.517233904183828ZM1306.2155863862995 0.0V-533.9396271406894H1425.4395187513549V-387.2241491437243L1411.336115326252 -429.87069152395406Q1434.5947322783438 -484.2930847604596 1486.5473119445046 -512.3749729026664Q1538.4998916106656 -540.4568610448732 1614.6292000867115 -540.4568610448732V-421.43117277259915Q1606.5947322783438 -422.56048124864515 1599.8835356600912 -423.1251354866681Q1593.1723390418383 -423.6897897246911 1586.3964881855625 -423.6897897246911Q1515.3705831346197 -423.6897897246911 1473.2929763711252 -382.3880338174723Q1431.2153696076307 -341.0862779102536 1431.2153696076307 -258.67244743117277V0.0ZM1952.4742033383914 6.517233904183828Q1883.9914372425753 6.517233904183828 1831.9267830045524 -18.67672880988511Q1779.8621287665294 -43.870691523954044 1750.7328202904835 -96.45257966616084Q1721.6035118144375 -149.03446780836765 1721.6035118144375 -229.32755256882723V-533.9396271406894H1846.6032950357685V-245.6895729460221Q1846.6032950357685 -173.7585085627574 1879.534359419033 -138.56882722740082Q1912.465423802298 -103.37914589204422 1972.4568610448732 -103.37914589204422Q2015.9655321916323 -103.37914589204422 2048.702633860828 -121.28002384565359Q2081.439735530024 -139.18090179926295 2099.840613483633 -174.99989161066551Q2118.2414914372425 -210.81888142206807 2118.2414914372425 -263.87925428137873V-533.9396271406894H2243.2412746585737V0.0H2124.017342293518V-144.0689356167353L2145.2500541946674 -100.19824409278127Q2117.9914372425756 -48.38792542813787 2066.2328202904837 -20.935345761977022Q2014.4742033383914 6.517233904183828 1952.4742033383914 6.517233904183828Z"/></svg></a>
+    <nav aria-label="Principal">
+      <a href="#que-hace">Qué hace</a>
+      <a href="#campo">Para el campo</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+  <div class="wrap hero">
+    <div class="hero-text">
+      <span class="eyebrow">Gestión para distribuidoras de insumos agrícolas</span>
+      <h1>Tu distribuidora,<br>en orden.</h1>
+      <p class="lead">Teru reúne la facturación electrónica, los clientes, el stock y las cobranzas en un sistema que se entiende al entrar. Hecho en Paraguay, para cómo se vende en el campo.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#contacto">Hablemos</a>
+        <a class="btn btn-ghost" href="#que-hace">Ver qué hace</a>
+      </div>
+    </div>
+    <div class="hero-mark"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450"><g transform="translate(0 2)"><g stroke="#5B8C3A" stroke-width="11" stroke-linecap="butt" fill="none"><path d="M118 378 L336 343"/><path d="M88 404 L306 369"/><path d="M58 430 L276 395"/></g><g stroke="#20262C" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M214 272 L207 318 L212 358"/><path d="M239 270 L232 314 L237 354"/></g><path fill="#20262C" d="M58 256 C104 232 150 196 194 170 C210 160 222 148 226.9 129.7 A42 42 0 1 1 292.1 141.2 C300 164 303 192 293 220 C283 250 252 277 210 279 C156 281 108 272 58 256 Z"/><path fill="#20262C" d="M249 73 C224 66 194 54 156 30 C188 58 216 76 241 87 Z"/><path fill="#20262C" d="M296 96 L343 118 L294 128 Z"/><path fill="#FFFFFF" d="M284 222 C275 246 250 268 210 269.5 C170 271 132 264 102 256 C162 252 228 240 267 200 C275 205 281 212 284 222 Z"/><circle cx="274" cy="104" r="12.5" fill="#D7332C"/><circle cx="275.5" cy="105.5" r="5.2" fill="#20262C"/><path fill="#20262C" d="M257 85 L293 90 L293 101 L257 94 Z"/></g></svg></div>
+  </div>
+
+  <svg class="horizon" aria-hidden="true" viewBox="0 0 1280 90" preserveAspectRatio="none">
+    <g stroke="#5B8C3A" stroke-width="4" fill="none"><path d="M0 60 L1280 10"/><path d="M0 75 L1280 25"/><path d="M0 90 L1280 40"/></g>
+  </svg>
+
+  <section id="que-hace" class="wrap block">
+    <h2>Qué hace</h2>
+    <div class="features">
+      <div class="feature">
+        <span class="tag tag-first">Primero</span>
+        <h3>Facturación electrónica</h3>
+        <p>Facturas, notas de crédito y remisiones, firmadas y enviadas a SIFEN. Revisás antes de emitir, porque un documento emitido no se deshace.</p>
+      </div>
+      <div class="feature">
+        <span class="tag">Después</span>
+        <h3>Clientes y cobranzas</h3>
+        <p>El saldo de cada cliente, sus pagarés y sus recibos, a la vista de quien vende y de quien cobra.</p>
+      </div>
+      <div class="feature">
+        <span class="tag">Después</span>
+        <h3>Stock y depósitos</h3>
+        <p>Qué hay, en qué depósito y de qué lote.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="campo" class="mist">
+    <div class="wrap block field">
+      <h2>Pensado para como se vende en el campo</h2>
+      <ul class="points">
+        <li><strong>Ventas a crédito</strong>Cada venta a crédito con su pagaré, y un aviso cuando falta.</li>
+        <li><strong>En dólares</strong>La factura en dólares, con su total en guaraníes.</li>
+        <li><strong>Desde el celular</strong>Las pantallas funcionan también en el teléfono.</li>
+        <li><strong>Fácil al entrar</strong>Un menú por área y una búsqueda en palabras simples.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<section id="contacto" class="dark">
+  <div class="wrap block contact">
+    <div>
+      <h2>¿Tenés una distribuidora?</h2>
+      <p>Contanos cómo trabajás. Teru está en desarrollo y lo armamos con quienes lo van a usar.</p>
+    </div>
+    <a class="btn btn-light" href="mailto:contacto@teru.com.py">contacto@teru.com.py</a>
+  </div>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 DELROS E.A.S. · Paraguay</span>
+      <span>teru.com.py</span>
+    </div>
+  </footer>
+</section>
+</body>
+</html>
