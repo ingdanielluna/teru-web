@@ -16,7 +16,7 @@ Open the folder in VS Code, right-click `site/index.html` → **Show Preview** (
 
 ## Contact
 
-The page's contact button opens contacto@teru.com.py, an alias of admin@teru.com.py in Google Workspace.
+The page's contact button opens contact@teru.com.py, an alias of admin@teru.com.py in Google Workspace.
 
 ## Hosting
 
